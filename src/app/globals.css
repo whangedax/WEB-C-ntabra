@@ -1,0 +1,27 @@
+/* src/app/globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #4A90E2;
+  --background-light: #F8F9FA;
+  --background-dark: #1C1C1E;
+  --surface-light: #FFFFFF;
+  --surface-dark: #2C2C2E;
+  --text-light-primary: #333333;
+  --text-dark-primary: #E5E5E7;
+  --text-light-secondary: #638872;
+  --text-dark-secondary: #a0a7a3;
+  --border-light: #EAECEF;
+  --border-dark: #3A3A3C;
+  --status-completed: #28A745;
+  --status-processing: #FFC107;
+  --status-pending: #6c757d;
+  --positive: #078829;
+  --negative: #e72a08;
+  --success: #2ECC71;
+  --warning: #F39C12;
+  --danger: #E74C3C;
+  --info: #3B82F6;
+}
